@@ -1,0 +1,402 @@
+[
+ {
+  "input": {
+   "customerId": "C1001",
+   "lines": [
+    {
+     "no": "TY-HB-M10x40-88Z",
+     "qty": 20000,
+     "price": null
+    },
+    {
+     "no": "TY-FN-M10-8Z",
+     "qty": 20000,
+     "price": null
+    },
+    {
+     "no": "TY-FW-M10-Z",
+     "qty": 40000,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 2264.29,
+   "goods": 2118,
+   "chargesCur": 146.29,
+   "charges": {
+    "origin": 5003,
+    "freight": 0,
+    "insurance": 0
+   },
+   "pack": {
+    "cartons": 38,
+    "nw": 1094,
+    "gw": 1116.8,
+    "cbm": 0.428,
+    "dhlKg": 1117
+   },
+   "dhl": {
+    "kg": 1117,
+    "cost": 1049177
+   },
+   "seaMode": "LCL",
+   "marginPct": 25.2,
+   "approval": "none",
+   "incoterm": "FOB",
+   "units": [
+    0.0586,
+    0.0291,
+    0.0091
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1002",
+   "lines": [
+    {
+     "no": "TY-HB-M8x30-88Z",
+     "qty": 30000,
+     "price": 0.0385
+    },
+    {
+     "no": "TY-SC-M6x20-129",
+     "qty": 20000,
+     "price": null
+    },
+    {
+     "no": "TY-TR-M16x1000-48Z",
+     "qty": 300,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 2632.25,
+   "goods": 2379.19,
+   "chargesCur": 253.06,
+   "charges": {
+    "origin": 4985,
+    "freight": 2575,
+    "insurance": 500
+   },
+   "pack": {
+    "cartons": 55,
+    "nw": 1051,
+    "gw": 1078,
+    "cbm": 0.731,
+    "dhlKg": 1078
+   },
+   "dhl": {
+    "kg": 1078,
+    "cost": 944433
+   },
+   "seaMode": "LCL",
+   "marginPct": 25.8,
+   "approval": "none",
+   "incoterm": "CIF",
+   "units": [
+    0.0385,
+    0.0377,
+    1.5673
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1002",
+   "incoterm": "CIF",
+   "allocate": true,
+   "lines": [
+    {
+     "no": "TY-HB-M8x30-88Z",
+     "qty": 30000,
+     "price": null
+    },
+    {
+     "no": "TY-SC-M6x20-129",
+     "qty": 20000,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 2194,
+   "goods": 2194,
+   "chargesCur": 246.12,
+   "charges": {
+    "origin": 4950,
+    "freight": 2389,
+    "insurance": 500
+   },
+   "pack": {
+    "cartons": 25,
+    "nw": 676,
+    "gw": 691,
+    "cbm": 0.282,
+    "dhlKg": 691
+   },
+   "dhl": {
+    "kg": 691,
+    "cost": 607975
+   },
+   "seaMode": "LCL",
+   "marginPct": 27.8,
+   "approval": "none",
+   "incoterm": "CIF",
+   "units": [
+    0.0448,
+    0.0425
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1003",
+   "lines": [
+    {
+     "no": "TY-SC-M8x25-A2",
+     "qty": 10000,
+     "price": null
+    },
+    {
+     "no": "TY-AN-M12x100-A4",
+     "qty": 1000,
+     "price": null
+    },
+    {
+     "no": "TY-HB-M12x50-109B",
+     "qty": 5000,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 404942,
+   "goods": 375070,
+   "chargesCur": 29872,
+   "charges": {
+    "origin": 4950,
+    "freight": 1338,
+    "insurance": 0
+   },
+   "pack": {
+    "cartons": 22,
+    "nw": 527,
+    "gw": 540.2,
+    "cbm": 0.248,
+    "dhlKg": 540.5
+   },
+   "dhl": {
+    "kg": 540.5,
+    "cost": 318566
+   },
+   "seaMode": "LCL",
+   "marginPct": 26.5,
+   "approval": "none",
+   "incoterm": "CFR",
+   "units": [
+    15.73,
+    118.57,
+    19.84
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1004",
+   "lines": [
+    {
+     "no": "TY-ST-4.2x19-PH",
+     "qty": 20000,
+     "price": null
+    },
+    {
+     "no": "TY-AN-M12x100-A4",
+     "qty": 200,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 1562.53,
+   "goods": 345.26,
+   "chargesCur": 1217.27,
+   "charges": {
+    "origin": 0,
+    "freight": 38770,
+    "insurance": 0
+   },
+   "pack": {
+    "cartons": 3,
+    "nw": 61.6,
+    "gw": 63.4,
+    "cbm": 0.034,
+    "dhlKg": 63.5
+   },
+   "dhl": {
+    "kg": 63.5,
+    "cost": 38770
+   },
+   "seaMode": "LCL",
+   "marginPct": 33.6,
+   "approval": "none",
+   "incoterm": "DAP",
+   "units": [
+    0.0091,
+    0.8163
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1004",
+   "method": "dhl",
+   "incoterm": "EXW",
+   "lines": [
+    {
+     "no": "TY-FW-M10-Z",
+     "qty": 10000,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 107,
+   "goods": 107,
+   "chargesCur": 0,
+   "charges": {
+    "origin": 0,
+    "freight": 0,
+    "insurance": 0
+   },
+   "pack": {
+    "cartons": 2,
+    "nw": 43,
+    "gw": 44.2,
+    "cbm": 0.023,
+    "dhlKg": 44.5
+   },
+   "dhl": {
+    "kg": 44.5,
+    "cost": 28715
+   },
+   "seaMode": "LCL",
+   "marginPct": 38.4,
+   "approval": "none",
+   "incoterm": "EXW",
+   "units": [
+    0.0107
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1005",
+   "method": "sea",
+   "incoterm": "CFR",
+   "lines": [
+    {
+     "no": "TY-TR-M16x1000-48Z",
+     "qty": 900,
+     "price": null
+    },
+    {
+     "no": "TY-HB-M12x50-109B",
+     "qty": 9000,
+     "price": 0.11
+    }
+   ]
+  },
+  "expect": {
+   "total": 2721.69,
+   "goods": 2459.43,
+   "chargesCur": 262.26,
+   "charges": {
+    "origin": 5255,
+    "freight": 3098,
+    "insurance": 0
+   },
+   "pack": {
+    "cartons": 110,
+    "nw": 1629,
+    "gw": 1677,
+    "cbm": 1.573,
+    "dhlKg": 1677
+   },
+   "dhl": {
+    "kg": 1677,
+    "cost": 1465204
+   },
+   "seaMode": "LCL",
+   "marginPct": 20.7,
+   "approval": "manager",
+   "incoterm": "CFR",
+   "units": [
+    1.6327,
+    0.11
+   ]
+  }
+ },
+ {
+  "input": {
+   "customerId": "C1001",
+   "method": "sea",
+   "incoterm": "CIF",
+   "lines": [
+    {
+     "no": "TY-FW-M10-Z",
+     "qty": 150000,
+     "price": null
+    },
+    {
+     "no": "TY-ST-4.2x19-PH",
+     "qty": 220000,
+     "price": null
+    },
+    {
+     "no": "TY-FN-M10-8Z",
+     "qty": 60000,
+     "price": null
+    },
+    {
+     "no": "TY-SC-M6x20-129",
+     "qty": 90000,
+     "price": null
+    }
+   ]
+  },
+  "expect": {
+   "total": 8192.32,
+   "goods": 7851,
+   "chargesCur": 341.32,
+   "charges": {
+    "origin": 5648,
+    "freight": 5525,
+    "insurance": 500
+   },
+   "pack": {
+    "cartons": 81,
+    "nw": 2502,
+    "gw": 2550.6,
+    "cbm": 0.912,
+    "dhlKg": 2551
+   },
+   "dhl": {
+    "kg": 2551,
+    "cost": 2386238
+   },
+   "seaMode": "LCL",
+   "marginPct": 28.2,
+   "approval": "none",
+   "incoterm": "CIF",
+   "units": [
+    0.0091,
+    0.0078,
+    0.0291,
+    0.0336
+   ]
+  }
+ }
+]

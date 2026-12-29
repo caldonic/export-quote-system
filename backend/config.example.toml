@@ -1,0 +1,90 @@
+# 報價設定：ERP 沒有的資料放這裡（示範值，不是真實運費和匯率）
+# 複製成 config.toml 再改。連線字串不要寫在這裡，用環境變數 ERP_CONN。
+
+validityDays = 30  # 報價有效天數
+
+[company]
+nameEn = "Taiyue Fasteners Co., Ltd."
+nameZh = "台岳扣件工業（虛構）"
+addressEn = "No. 1, Demo Rd., Taiping Dist., Taichung City, Taiwan (fictional)"
+tel = "+886-4-0000-0000 (demo)"
+email = "sales@example.com"
+
+[fx]  # 1 外幣 = 新台幣
+USD = 31.85
+EUR = 34.2
+JPY = 0.2105
+
+[tiers]  # 客戶等級折扣
+A = 0.08
+B = 0.04
+C = 0
+
+[dhl]
+divisor = 5000
+fuelPct = 26
+
+[dhl.zones]  # 新台幣：首 0.5kg、每續 0.5kg、30kg 以上每 kg
+"1" = [1150, 260, 420]
+"2" = [1250, 280, 460]
+"3" = [1650, 420, 690]
+"4" = [1750, 450, 740]
+
+[dhl.transit]
+"1" = "2–3 天"
+"2" = "2–3 天"
+"3" = "3–5 天"
+"4" = "3–5 天"
+
+[sea]
+origin = "Taichung"
+fcl20Cbm = 28
+fcl20Kg = 21000
+minWM = 1
+
+[sea.lclOrigin]  # 新台幣
+trucking = 1800
+thcPerWM = 450
+doc = 1500
+customs = 1200
+
+[sea.fclOrigin]
+trucking = 9000
+thcPerCtnr = 6800
+doc = 1500
+customs = 1200
+
+[sea.ports."Hamburg"]  # 美元
+lcl = 68
+fcl20 = 1650
+transit = "約 32 天"
+
+[sea.ports."Los Angeles"]  # 美元
+lcl = 75
+fcl20 = 1900
+transit = "約 18 天"
+
+[sea.ports."Tokyo"]  # 美元
+lcl = 42
+fcl20 = 650
+transit = "約 5 天"
+
+[sea.ports."Penang"]  # 美元
+lcl = 35
+fcl20 = 520
+transit = "約 9 天"
+
+[sea.ports."Melbourne"]  # 美元
+lcl = 58
+fcl20 = 1350
+transit = "約 20 天"
+
+[insurance]
+pct = 0.15
+upliftPct = 110
+minTwd = 500
+
+[approval]  # 毛利低於幾 % 要誰核准
+managerBelowPct = 18
+gmBelowPct = 10
+
