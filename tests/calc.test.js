@@ -1,4 +1,4 @@
-// node --test tests/：檢查計算規則本身合理
+// node --test：檢查計算規則本身合理
 const test = require("node:test"), assert = require("node:assert");
 const ERP = require("../js/data.js"), C = require("../js/calc.js");
 const q = (inp) => C.quote(ERP, inp);

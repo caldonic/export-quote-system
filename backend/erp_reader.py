@@ -75,5 +75,5 @@ def build_erp(conn, cfg: dict, cust_no: str, item_nos: list[str]) -> dict:
 
 
 def load_sample() -> dict:
-    """沒有 ERP 時用示範資料（跟網頁同一份）。"""
+    """沒有 ERP 連線時讀 erp_sample.json（跟網頁同一份）。"""
     return json.loads((Path(__file__).parent / "erp_sample.json").read_text(encoding="utf-8"))

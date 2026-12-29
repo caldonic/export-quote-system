@@ -1,5 +1,5 @@
--- 報價用的唯讀檢視表。實際欄位名稱要看客戶用哪一套 ERP（鼎新、正航、SAP B1…），
--- 這裡用通用名稱示範：料號主檔 + 包裝規格 + 價格 + 庫存。
+-- 報價用的唯讀檢視表。欄位名稱依 ERP 而定（鼎新、正航、SAP B1…），
+-- 這裡用通用名稱：料號主檔 + 包裝規格 + 價格 + 庫存。
 CREATE OR ALTER VIEW dbo.v_QuoteItem AS
 SELECT  i.ItemNo,
         i.DescEN, i.DescZH, i.HsCode,

@@ -1,14 +1,12 @@
-# 報價設定：ERP 沒有的資料放這裡（示範值，不是真實運費和匯率）
+# 報價設定：ERP 沒有的資料放這裡（運費表、匯率、毛利門檻）
 # 複製成 config.toml 再改。連線字串不要寫在這裡，用環境變數 ERP_CONN。
 
 validityDays = 30  # 報價有效天數
 
 [company]
 nameEn = "Taiyue Fasteners Co., Ltd."
-nameZh = "台岳扣件工業（虛構）"
-addressEn = "No. 1, Demo Rd., Taiping Dist., Taichung City, Taiwan (fictional)"
-tel = "+886-4-0000-0000 (demo)"
-email = "sales@example.com"
+nameZh = "台岳扣件工業股份有限公司"
+addressEn = "Taiping Dist., Taichung City, Taiwan"
 
 [fx]  # 1 外幣 = 新台幣
 USD = 31.85

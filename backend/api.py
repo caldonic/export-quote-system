@@ -1,8 +1,8 @@
-"""報價 API（FastAPI）。網頁把輸入 POST 過來，回傳計算結果；真實上線時網頁改呼叫這支，不再用瀏覽器裡的假資料。
+"""報價 API（FastAPI）。網頁把輸入 POST 過來，回傳計算結果。
 
 啟動：
     pip install -r requirements.txt
-    uvicorn api:app --port 8080            # 沒設 ERP_CONN 時用示範資料
+    uvicorn api:app --port 8080            # 沒設 ERP_CONN 時讀 erp_sample.json
 
 報價紀錄寫在另一個 SQLite 檔（quotes.db），不寫回 ERP。
 """
@@ -19,7 +19,7 @@ from pydantic import BaseModel, Field
 import erp_reader
 from quote_calc import quote
 
-app = FastAPI(title="Export Quotation API (demo)")
+app = FastAPI(title="Export Quotation API")
 DB = os.environ.get("QUOTE_DB", "quotes.db")
 
 

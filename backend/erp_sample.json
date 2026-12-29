@@ -1,10 +1,8 @@
 {
  "company": {
   "nameEn": "Taiyue Fasteners Co., Ltd.",
-  "nameZh": "台岳扣件工業（虛構）",
-  "addressEn": "No. 1, Demo Rd., Taiping Dist., Taichung City, Taiwan (fictional)",
-  "tel": "+886-4-0000-0000 (demo)",
-  "email": "sales@example.com"
+  "nameZh": "台岳扣件工業股份有限公司",
+  "addressEn": "Taiping Dist., Taichung City, Taiwan"
  },
  "asOf": "2026-12-28",
  "fx": {
@@ -18,8 +16,8 @@
   "C": 0
  },
  "salesReps": [
-  "王小明（示範）",
-  "陳怡君（示範）"
+  "王志豪",
+  "陳怡君"
  ],
  "customers": [
   {
@@ -34,11 +32,11 @@
    "port": "Hamburg",
    "dhlZone": 4,
    "payment": "T/T 30 days after B/L date",
-   "contact": "Mr. K. Weber (fictional)"
+   "contact": "Mr. K. Weber"
   },
   {
    "id": "C1002",
-   "name": "Pacific Rim Supply LLC",
+   "name": "Westbay Fastener Supply LLC",
    "country": "United States",
    "city": "Los Angeles",
    "currency": "USD",
@@ -48,11 +46,11 @@
    "port": "Los Angeles",
    "dhlZone": 3,
    "payment": "T/T 30% deposit, 70% before shipment",
-   "contact": "Ms. J. Ortiz (fictional)"
+   "contact": "Ms. J. Ortiz"
   },
   {
    "id": "C1003",
-   "name": "Kitamura Kikai K.K.",
+   "name": "Hirakawa Koki K.K.",
    "country": "Japan",
    "city": "Tokyo",
    "currency": "JPY",
@@ -62,7 +60,7 @@
    "port": "Tokyo",
    "dhlZone": 2,
    "payment": "T/T 60 days end of month",
-   "contact": "Mr. S. Kitamura (fictional)"
+   "contact": "Mr. T. Hirakawa"
   },
   {
    "id": "C1004",
@@ -76,7 +74,7 @@
    "port": "Penang",
    "dhlZone": 1,
    "payment": "T/T in advance",
-   "contact": "Mr. A. Rahman (fictional)"
+   "contact": "Mr. A. Rahman"
   },
   {
    "id": "C1005",
@@ -90,7 +88,7 @@
    "port": "Melbourne",
    "dhlZone": 3,
    "payment": "T/T 30 days after B/L date",
-   "contact": "Ms. R. Hughes (fictional)"
+   "contact": "Ms. R. Hughes"
   }
  ],
  "items": [
@@ -109,7 +107,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 48000,
+   "stock": 47260,
    "bin": "A-03-2",
    "lead": 14,
    "moq": 3000
@@ -129,7 +127,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 21000,
+   "stock": 21380,
    "bin": "A-03-4",
    "lead": 14,
    "moq": 2000
@@ -149,7 +147,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 6200,
+   "stock": 6175,
    "bin": "A-05-1",
    "lead": 21,
    "moq": 1000
@@ -169,7 +167,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 90000,
+   "stock": 88640,
    "bin": "B-01-3",
    "lead": 14,
    "moq": 5000
@@ -189,7 +187,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 12500,
+   "stock": 12340,
    "bin": "B-02-1",
    "lead": 21,
    "moq": 2000
@@ -209,7 +207,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 60000,
+   "stock": 58750,
    "bin": "C-01-2",
    "lead": 10,
    "moq": 5000
@@ -229,7 +227,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 150000,
+   "stock": 151200,
    "bin": "C-04-1",
    "lead": 7,
    "moq": 10000
@@ -249,7 +247,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 220000,
+   "stock": 216500,
    "bin": "D-02-3",
    "lead": 10,
    "moq": 20000
@@ -269,7 +267,7 @@
     16
    ],
    "tare": 0.6,
-   "stock": 1600,
+   "stock": 1580,
    "bin": "E-01-1",
    "lead": 28,
    "moq": 200
@@ -289,7 +287,7 @@
     12
    ],
    "tare": 0.4,
-   "stock": 900,
+   "stock": 912,
    "bin": "F-02-1",
    "lead": 21,
    "moq": 50
